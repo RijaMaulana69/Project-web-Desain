@@ -1,0 +1,6 @@
+[
+    {"id": "f1", "name": "High-Speed WiFi", "icon": "wifi"},
+    {"id": "f2", "name": "Infinity Pool", "icon": "person-swimming"},
+    {"id": "f3", "name": "Sky Restaurant", "icon": "utensils"},
+    {"id": "f4", "name": "24/7 Gym", "icon": "dumbbell"}
+]

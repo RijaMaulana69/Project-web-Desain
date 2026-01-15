@@ -1,0 +1,26 @@
+[
+    {
+        "id": "INV-69679E6F074F6",
+        "user_id": "user_id_1",
+        "user_name": "Rija Maulana",
+        "room_id": "65a1b2c3",
+        "room_name": "Deluxe Ocean View",
+        "checkin": "2026-01-14",
+        "checkout": "2026-01-24",
+        "total_price": 850000,
+        "status": "Pending",
+        "date_created": "2026-01-14 14:47:27"
+    },
+    {
+        "id": "INV-6967A08FDA000",
+        "user_id": "guest",
+        "user_name": "Rija Maulana",
+        "room_id": "65a1b2c3",
+        "room_name": "Deluxe Ocean View",
+        "checkin": "2026-01-14",
+        "checkout": "2026-01-17",
+        "total_price": 2550000,
+        "status": "Pending",
+        "date_created": "2026-01-14 14:56:31"
+    }
+]
